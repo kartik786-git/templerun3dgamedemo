@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temple Run 3D – Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Three.js from CDN -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <!-- ── Game HUD ── -->
+  <div id="game-hud">
+    <div id="score-display">
+      <span id="score-label">SCORE</span>
+      <span id="score-value">0</span>
+    </div>
+    <div id="controls-hint">
+      <span>↑ Jump</span>
+      <span>↓ Slide</span>
+      <span>← → Dodge</span>
+    </div>
+  </div>
+
+  <!-- ── Game Over Overlay ── -->
+  <div id="game-over-overlay" class="hidden">
+    <div id="game-over-box">
+      <h1>GAME OVER</h1>
+      <div id="final-score-label">SCORE</div>
+      <div id="final-score-value">0</div>
+      <div id="restart-hint">Press R or SPACE to restart</div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
